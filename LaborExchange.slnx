@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LaborExchange.Model/LaborExchange.Model.csproj" />
+  <Project Path="LaborExchange.UI/LaborExchange.UI.csproj" />
+</Solution>
